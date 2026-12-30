@@ -1,0 +1,94 @@
+{
+  "last_node_id": 1,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "MAGI2DirectorPlan",
+      "pos": [
+        60,
+        120
+      ],
+      "size": [
+        940,
+        740
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "first_image",
+          "type": "IMAGE",
+          "link": null,
+          "shape": 7
+        },
+        {
+          "name": "references",
+          "type": "MAGI2_REF_SPEC",
+          "link": null,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "timeline",
+          "type": "MAGI2_TIMELINE",
+          "slot_index": 0,
+          "links": null
+        },
+        {
+          "name": "report",
+          "type": "STRING",
+          "slot_index": 1,
+          "links": null
+        },
+        {
+          "name": "frame_count",
+          "type": "INT",
+          "slot_index": 2,
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MAGI2DirectorPlan"
+      },
+      "widgets_values": [
+        "{\"version\":1,\"global\":{\"prompt\":\"自然纪录片。清晨的松林，金色侧光，一只白尾尖的赤狐走在薄雪上。只听见风吹树梢和脚踩积雪的声音。\",\"refs\":[]},\"segments\":[{\"taskType\":\"t2v\",\"durationSec\":5,\"enabled\":true,\"continuity\":false,\"prompt\":\"低机位侧向跟拍。赤狐从画面左侧缓步走到一截倒木前，停下脚步，抬起右前爪。\",\"seed\":null,\"firstImage\":\"\",\"refs\":[]},{\"taskType\":\"t2v\",\"durationSec\":5,\"enabled\":true,\"continuity\":true,\"prompt\":\"赤狐把前爪搭上倒木，轻巧地跃过去，落地时扬起碎雪。镜头跟随它向右移动，末尾缓缓拉远。\",\"seed\":null,\"firstImage\":\"\",\"refs\":[]}]}",
+        640,
+        352,
+        "12.5",
+        42
+      ],
+      "color": "#1d4345",
+      "bgcolor": "#142e32"
+    }
+  ],
+  "links": [],
+  "groups": [
+    {
+      "id": 1,
+      "title": "01   分镜预演   ·   运行查看两段计划，无需模型",
+      "bounding": [
+        20,
+        20,
+        1000,
+        880
+      ],
+      "color": "#367e80",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.85,
+      "offset": [
+        50,
+        40
+      ]
+    }
+  },
+  "version": 0.4
+}

@@ -1,0 +1,388 @@
+{
+  "last_node_id": 7,
+  "last_link_id": 6,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "MAGI2W4A8BlockSwap",
+      "pos": [
+        40,
+        120
+      ],
+      "size": [
+        340,
+        270
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "swap",
+          "type": "MAGI2_SWAP",
+          "slot_index": 0,
+          "links": [
+            1
+          ]
+        }
+      ],
+      "title": "MAGI-2 W4A8 · Memory & Swap",
+      "properties": {
+        "Node name for S&R": "MAGI2W4A8BlockSwap"
+      },
+      "widgets_values": [
+        "Auto (Detect GPU)",
+        64,
+        1024,
+        true,
+        true,
+        0.0,
+        0.0,
+        true
+      ],
+      "color": "#22384c",
+      "bgcolor": "#1a2a38"
+    },
+    {
+      "id": 2,
+      "type": "MAGI2W4A8ModelLoader",
+      "pos": [
+        440,
+        120
+      ],
+      "size": [
+        360,
+        185
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "swap",
+          "type": "MAGI2_SWAP",
+          "link": 1,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model",
+          "type": "MAGI2_MODEL",
+          "slot_index": 0,
+          "links": [
+            2
+          ]
+        }
+      ],
+      "title": "MAGI-2 · 选择 W4A8 模型或分片目录",
+      "properties": {
+        "Node name for S&R": "MAGI2W4A8ModelLoader"
+      },
+      "widgets_values": [
+        "magi2_w4a8_int.safetensors",
+        "",
+        ""
+      ],
+      "color": "#22384c",
+      "bgcolor": "#1a2a38"
+    },
+    {
+      "id": 4,
+      "type": "MAGI2Director",
+      "pos": [
+        880,
+        120
+      ],
+      "size": [
+        940,
+        740
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MAGI2_MODEL",
+          "link": 2
+        },
+        {
+          "name": "first_image",
+          "type": "IMAGE",
+          "link": null,
+          "shape": 7
+        },
+        {
+          "name": "references",
+          "type": "MAGI2_REF_SPEC",
+          "link": null,
+          "shape": 7
+        },
+        {
+          "name": "timeline",
+          "type": "MAGI2_TIMELINE",
+          "link": null,
+          "shape": 7
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": null,
+          "shape": 7
+        },
+        {
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": null,
+          "shape": 7
+        },
+        {
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": null,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            3
+          ]
+        },
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "slot_index": 1,
+          "links": [
+            4
+          ]
+        },
+        {
+          "name": "fps",
+          "type": "FLOAT",
+          "slot_index": 2,
+          "links": [
+            5
+          ]
+        },
+        {
+          "name": "frame_count",
+          "type": "INT",
+          "slot_index": 3,
+          "links": null
+        },
+        {
+          "name": "report",
+          "type": "STRING",
+          "slot_index": 4,
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MAGI2Director"
+      },
+      "widgets_values": [
+        "{\"version\":1,\"global\":{\"prompt\":\"自然纪录片。清晨的松林，金色侧光，一只白尾尖的赤狐走在薄雪上。只听见风吹树梢和脚踩积雪的声音。\",\"refs\":[]},\"segments\":[{\"taskType\":\"t2v\",\"durationSec\":5,\"enabled\":true,\"continuity\":false,\"prompt\":\"低机位侧向跟拍。赤狐从画面左侧缓步走到一截倒木前，停下脚步，抬起右前爪。\",\"seed\":null,\"firstImage\":\"\",\"refs\":[]},{\"taskType\":\"t2v\",\"durationSec\":5,\"enabled\":true,\"continuity\":true,\"prompt\":\"赤狐把前爪搭上倒木，轻巧地跃过去，落地时扬起碎雪。镜头跟随它向右移动，末尾缓缓拉远。\",\"seed\":null,\"firstImage\":\"\",\"refs\":[]}]}",
+        640,
+        352,
+        "12.5",
+        42,
+        16,
+        8,
+        "Off (Exact)",
+        "euler",
+        "magi2_shifted",
+        7.0,
+        3.0,
+        "Default",
+        0,
+        false,
+        false,
+        "qwen3.5_27b_w4a8_int.safetensors",
+        "turbo_vae",
+        "ear_vae",
+        "Wan2.2_VAE.pth",
+        -1,
+        "",
+        ""
+      ],
+      "color": "#1d4345",
+      "bgcolor": "#142e32"
+    },
+    {
+      "id": 6,
+      "type": "CreateVideo",
+      "pos": [
+        1910,
+        120
+      ],
+      "size": [
+        310,
+        230
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 3
+        },
+        {
+          "name": "fps",
+          "type": "FLOAT",
+          "widget": {
+            "name": "fps"
+          },
+          "link": 5
+        },
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 4,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "slot_index": 0,
+          "links": [
+            6
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CreateVideo"
+      },
+      "widgets_values": [
+        12.5,
+        "auto",
+        "sRGB",
+        "auto",
+        "none"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "SaveVideo",
+      "pos": [
+        1910,
+        445
+      ],
+      "size": [
+        360,
+        385
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 6
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "slot_index": 0,
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "video/MAGI-2/Director_t2v",
+        "mp4",
+        "auto"
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "MAGI2_SWAP"
+    ],
+    [
+      2,
+      2,
+      0,
+      4,
+      0,
+      "MAGI2_MODEL"
+    ],
+    [
+      3,
+      4,
+      0,
+      6,
+      0,
+      "IMAGE"
+    ],
+    [
+      4,
+      4,
+      1,
+      6,
+      2,
+      "AUDIO"
+    ],
+    [
+      5,
+      4,
+      2,
+      6,
+      1,
+      "FLOAT"
+    ],
+    [
+      6,
+      6,
+      0,
+      7,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "02   文生视频   ·   第二段以上一段末帧续拍",
+      "bounding": [
+        20,
+        20,
+        2300,
+        880
+      ],
+      "color": "#367e80",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.6,
+      "offset": [
+        50,
+        40
+      ]
+    }
+  },
+  "version": 0.4
+}

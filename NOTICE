@@ -1,0 +1,13 @@
+ComfyUI MAGI-2 Director
+Adapted from AIMixer/ComfyUI_MiniMaxH3_Director
+https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director
+Source revision 6aad6daaa8b80f4231ba624a5a85bcaf4df9fe26
+Copyright 2026 ComfyUI-Bernini Contributors
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The timeline editor, upload helpers, pack handling and workflow conversion
+have been modified for MAGI-2. H3-specific inference has been replaced with
+an adapter to the separately installed MAGI-2-ComfyUI W4A8 nodes.
+
+MAGI-2-ComfyUI, SandAI MAGI-2, model weights and tokenizers are not included.
+Their respective licenses apply separately.
